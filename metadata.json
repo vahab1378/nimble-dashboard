@@ -1,0 +1,5 @@
+{
+  "name": "Nimble response time dashboard",
+  "description": "Customized dashboard to show the nimble component acurracy",
+  "requestFramePermissions": []
+}
